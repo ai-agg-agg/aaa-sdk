@@ -1,0 +1,18 @@
+{
+  "name": "@ai-agg-agg/aaa-sdk",
+  "version": "1.0.0",
+  "description": "Shared contracts, registry and lib utilities for the aaa CLI plugin ecosystem",
+  "type": "module",
+  "main": "./src/index.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ai-agg-agg/aaa-sdk.git"
+  },
+  "license": "MIT",
+  "files": [
+    "src"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
